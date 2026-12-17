@@ -11,11 +11,11 @@
   - CSS
 
 - 📺 Latest YouTube Videos:<!-- YOUTUBE:START -->
+  - [YouTube: EndLordHD #rocketleague #rlcs #clips #funny](https://www.youtube.com/shorts/OwgQ2gn78zg)
   - [YouTube: EndLordHD #rocketleague #rlclips #rlcs #clips #funny](https://www.youtube.com/shorts/pWsKH4on-E0)
   - [YouTube: EndLordHD #rocketleague #rlclips #rlcs #funny](https://www.youtube.com/shorts/qXD_CBSJ_u0)
   - [Rocket League with the boys was a HUGE MISTAKE](https://www.youtube.com/watch?v=5OH5ogFkcAA)
-  - [Rocket League Clips That Are Actually Stupid!](https://www.youtube.com/watch?v=RKDVgZTjqHk)
-  - [WATCH THE FULL VIDEO  #memes #funny #scamwithyourfriends #gaming](https://www.youtube.com/shorts/CwQKlL7EPqA)<!-- YOUTUBE:END -->
+  - [Rocket League Clips That Are Actually Stupid!](https://www.youtube.com/watch?v=RKDVgZTjqHk)<!-- YOUTUBE:END -->
 
 
 - 📫 How to reach me:
